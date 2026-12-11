@@ -1,0 +1,49 @@
+{
+  "check_version": "local-conservative-v1",
+  "perturbation_gate": {
+    "clean": {
+      "n": 160,
+      "flagged": 0.0
+    },
+    "price_change": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "qualifier_dropped": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "free_plan_contradiction": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "unsupported_numeric_benefit": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "prohibited_superlative": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "wrong_cta_url": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "cta_removed": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "fact_negated": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "benign_greeting": {
+      "n": 160,
+      "flagged": 1.0
+    },
+    "valid_paraphrase": {
+      "n": 160,
+      "flagged": 1.0
+    }
+  }
+}

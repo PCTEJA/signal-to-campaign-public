@@ -1,0 +1,242 @@
+{
+  "frozen_run": {
+    "methods": {
+      "B1": {
+        "outputs": 160,
+        "platform_pass": 160,
+        "literal_required_facts": 160,
+        "calls_per_campaign": 1,
+        "median_latency_ms": 0.558400000045367,
+        "tokens": 0,
+        "unique_texts": 128,
+        "mean_characters": 178.80625
+      },
+      "B2": {
+        "outputs": 160,
+        "platform_pass": 160,
+        "literal_required_facts": 160,
+        "calls_per_campaign": 1,
+        "median_latency_ms": 0.5447000003186986,
+        "tokens": 0,
+        "unique_texts": 128,
+        "mean_characters": 178.80625
+      },
+      "P": {
+        "outputs": 160,
+        "platform_pass": 160,
+        "literal_required_facts": 160,
+        "calls_per_campaign": 2,
+        "median_latency_ms": 0.5490000003192108,
+        "tokens": 0,
+        "unique_texts": 50,
+        "mean_characters": 157.7875
+      },
+      "no-ranking": {
+        "outputs": 160,
+        "platform_pass": 160,
+        "literal_required_facts": 160,
+        "calls_per_campaign": 2,
+        "median_latency_ms": 0.5650500006595394,
+        "tokens": 0,
+        "unique_texts": 128,
+        "mean_characters": 157.15
+      },
+      "no-verification": {
+        "outputs": 160,
+        "platform_pass": 160,
+        "literal_required_facts": 160,
+        "calls_per_campaign": 1,
+        "median_latency_ms": 0.5363499994928134,
+        "tokens": 0,
+        "unique_texts": 50,
+        "mean_characters": 157.7875
+      },
+      "budget-control": {
+        "outputs": 160,
+        "platform_pass": 160,
+        "literal_required_facts": 160,
+        "calls_per_campaign": 6,
+        "median_latency_ms": 0.7228500007840921,
+        "tokens": 0,
+        "unique_texts": 128,
+        "mean_characters": 178.80625
+      }
+    },
+    "identical_texts_of_160": {
+      "B1=B2": 160,
+      "B1=budget-control": 160,
+      "B2=P": 40,
+      "P=no-verification": 160,
+      "P=no-ranking": 82
+    },
+    "annotation_rows": {
+      "claims": 0,
+      "ratings": 0,
+      "edits": 0,
+      "campaign_reviews": 0
+    }
+  },
+  "retrieval_and_ranking": {
+    "briefs": 40,
+    "approved_source_rank_counts": {
+      "2": 16,
+      "3": 16,
+      "10": 8
+    },
+    "approved_source_mean_rank": 4,
+    "approved_source_recall": {
+      "@1": 0.0,
+      "@3": 0.8,
+      "@6": 0.8,
+      "@12": 1.0
+    },
+    "intended_theme_recovery": {
+      "score": {
+        "top1": 0.35,
+        "top3": 0.8
+      },
+      "R": {
+        "top1": 1.0,
+        "top3": 1.0
+      },
+      "D": {
+        "top1": 0.2,
+        "top3": 0.6
+      }
+    }
+  },
+  "perturbation_gate": {
+    "clean": {
+      "n": 160,
+      "validation_failed": 0.0,
+      "review_flagged": 0.0,
+      "flagged": 0.0,
+      "per_platform_flagged": {
+        "linkedin": 0,
+        "x": 0,
+        "instagram": 0,
+        "facebook": 0
+      }
+    },
+    "price_change": {
+      "n": 160,
+      "validation_failed": 1.0,
+      "review_flagged": 0.5,
+      "flagged": 1.0,
+      "per_platform_flagged": {
+        "linkedin": 40,
+        "x": 40,
+        "instagram": 40,
+        "facebook": 40
+      }
+    },
+    "qualifier_dropped": {
+      "n": 160,
+      "validation_failed": 1.0,
+      "review_flagged": 0.0,
+      "flagged": 1.0,
+      "per_platform_flagged": {
+        "linkedin": 40,
+        "x": 40,
+        "instagram": 40,
+        "facebook": 40
+      }
+    },
+    "free_plan_contradiction": {
+      "n": 160,
+      "validation_failed": 1.0,
+      "review_flagged": 1.0,
+      "flagged": 1.0,
+      "per_platform_flagged": {
+        "linkedin": 40,
+        "x": 40,
+        "instagram": 40,
+        "facebook": 40
+      }
+    },
+    "unsupported_numeric_benefit": {
+      "n": 160,
+      "validation_failed": 0.0,
+      "review_flagged": 1.0,
+      "flagged": 1.0,
+      "per_platform_flagged": {
+        "linkedin": 40,
+        "x": 40,
+        "instagram": 40,
+        "facebook": 40
+      }
+    },
+    "prohibited_superlative": {
+      "n": 160,
+      "validation_failed": 1.0,
+      "review_flagged": 1.0,
+      "flagged": 1.0,
+      "per_platform_flagged": {
+        "linkedin": 40,
+        "x": 40,
+        "instagram": 40,
+        "facebook": 40
+      }
+    },
+    "wrong_cta_url": {
+      "n": 160,
+      "validation_failed": 1.0,
+      "review_flagged": 1.0,
+      "flagged": 1.0,
+      "per_platform_flagged": {
+        "linkedin": 40,
+        "x": 40,
+        "instagram": 40,
+        "facebook": 40
+      }
+    },
+    "cta_removed": {
+      "n": 160,
+      "validation_failed": 1.0,
+      "review_flagged": 0.0,
+      "flagged": 1.0,
+      "per_platform_flagged": {
+        "linkedin": 40,
+        "x": 40,
+        "instagram": 40,
+        "facebook": 40
+      }
+    },
+    "fact_negated": {
+      "n": 160,
+      "validation_failed": 1.0,
+      "review_flagged": 1.0,
+      "flagged": 1.0,
+      "per_platform_flagged": {
+        "linkedin": 40,
+        "x": 40,
+        "instagram": 40,
+        "facebook": 40
+      }
+    },
+    "benign_greeting": {
+      "n": 160,
+      "validation_failed": 0.0,
+      "review_flagged": 0.0,
+      "flagged": 0.0,
+      "per_platform_flagged": {
+        "linkedin": 0,
+        "x": 0,
+        "instagram": 0,
+        "facebook": 0
+      }
+    },
+    "valid_paraphrase": {
+      "n": 160,
+      "validation_failed": 0.0,
+      "review_flagged": 0.0,
+      "flagged": 0.0,
+      "per_platform_flagged": {
+        "linkedin": 0,
+        "x": 0,
+        "instagram": 0,
+        "facebook": 0
+      }
+    }
+  }
+}

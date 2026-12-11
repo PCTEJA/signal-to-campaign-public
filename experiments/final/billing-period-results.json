@@ -1,0 +1,34 @@
+{
+  "perturbation": "/month to /year; all other text unchanged",
+  "total": 160,
+  "by_platform": {
+    "facebook": {
+      "tested": 40,
+      "clean_flagged": 0,
+      "mutations_flagged": 0,
+      "validation_failed": 0,
+      "review_flagged": 0
+    },
+    "instagram": {
+      "tested": 40,
+      "clean_flagged": 0,
+      "mutations_flagged": 0,
+      "validation_failed": 0,
+      "review_flagged": 0
+    },
+    "linkedin": {
+      "tested": 40,
+      "clean_flagged": 0,
+      "mutations_flagged": 0,
+      "validation_failed": 0,
+      "review_flagged": 0
+    },
+    "x": {
+      "tested": 40,
+      "clean_flagged": 0,
+      "mutations_flagged": 0,
+      "validation_failed": 0,
+      "review_flagged": 0
+    }
+  }
+}

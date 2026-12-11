@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signal-to-campaign"
+version = "1.0.0"
+description = "Evidence-grounded cross-platform campaign workbench"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+semantic = ["sentence-transformers>=3,<6"]
+hosted = ["Flask>=3.1,<4", "waitress>=3.0.2,<4"]
+
+[tool.setuptools]
+packages = ["stc"]
